@@ -37,7 +37,6 @@ export default function NotesStudio() {
       <PageHeader
         section="Study Tools"
         title="Notes Studio"
-        subtitle="Write, organize, and revise subject-wise notes alongside key points and formula cards."
         actions={
           <button type="button" className="btn btn-primary btn-sm" onClick={createNewNote}>
             <Plus size={15} /> New Note

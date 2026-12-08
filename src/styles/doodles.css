@@ -85,12 +85,6 @@
   color: var(--color-lavender);
 }
 
-.welcome-banner-subtitle {
-  font-size: 0.97rem;
-  color: var(--text-secondary);
-  max-width: 480px;
-}
-
 .welcome-banner-visual {
   position: relative;
   z-index: 2;

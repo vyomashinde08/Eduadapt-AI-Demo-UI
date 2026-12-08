@@ -55,12 +55,6 @@ export default function Signup() {
 
         <div style={{ position: 'relative', zIndex: 2 }}>
           <img src={images.logo} alt="EduAdapt AI" style={{ height: 60, objectFit: 'contain' }} />
-          <h2 style={{ fontSize: '2rem', fontWeight: 900, marginTop: 22, maxWidth: 420 }}>
-            Start Your Adaptive IT Learning Journey
-          </h2>
-          <p style={{ marginTop: 10, color: 'var(--text-secondary)', maxWidth: 400 }}>
-            Customize your study companion, pick your IT career path, and unlock AI-powered revision tools.
-          </p>
         </div>
 
         <div style={{ position: 'relative', zIndex: 2, display: 'flex', justifyContent: 'center' }}>
@@ -89,18 +83,6 @@ export default function Signup() {
           <h1 style={{ fontSize: '1.55rem', fontWeight: 900, textAlign: 'center' }}>
             Create Your Account
           </h1>
-          <p
-            style={{
-              textAlign: 'center',
-              color: 'var(--text-secondary)',
-              fontSize: '0.9rem',
-              marginTop: 4,
-              marginBottom: 18,
-            }}
-          >
-            Join EduAdapt AI — Learn. Adapt. Grow.
-          </p>
-
           {error && (
             <div
               role="alert"

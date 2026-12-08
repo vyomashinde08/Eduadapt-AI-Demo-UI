@@ -57,10 +57,6 @@ export default function Onboarding() {
         <h1 style={{ fontSize: '1.75rem', fontWeight: 900, marginTop: 18 }}>
           Let’s Tailor Your Study Space
         </h1>
-        <p style={{ color: 'var(--text-secondary)', marginTop: 4, marginBottom: 22 }}>
-          Choose your student illustration, IT track, and daily focus goal. You can update these anytime in Settings.
-        </p>
-
         {/* Live Welcome Banner Preview */}
         <div className="welcome-banner" style={{ marginBottom: 24, padding: '18px 24px' }}>
           <div className="welcome-banner-content">

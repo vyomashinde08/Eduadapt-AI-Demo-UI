@@ -14,7 +14,6 @@ export default function CareerPaths() {
       <PageHeader
         section="Progress & Settings"
         title="IT Career Paths"
-        subtitle="Explore structured industry tracks, required technical skills, and step-by-step roadmaps."
       />
 
       {/* Interactive Roadmap Visualization */}
@@ -123,10 +122,6 @@ export default function CareerPaths() {
                   </span>
                 </div>
               </div>
-
-              <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
-                {career.description}
-              </p>
 
               <div className="progress-track">
                 <div

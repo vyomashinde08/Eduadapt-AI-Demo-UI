@@ -18,12 +18,6 @@ export default function ForgotPassword() {
       <div className="auth-visual-pane">
         <div>
           <img src={images.logo} alt="EduAdapt AI" style={{ height: 58, objectFit: 'contain' }} />
-          <h2 style={{ fontSize: '2rem', fontWeight: 900, marginTop: 22 }}>
-            Don’t Worry, We’ve Got You Covered.
-          </h2>
-          <p style={{ marginTop: 10, color: 'var(--text-secondary)', maxWidth: 380 }}>
-            Reset your account password in seconds and get right back to your courses and AI study assistant.
-          </p>
         </div>
         <div style={{ display: 'flex', justifyContent: 'center' }}>
           <img
@@ -43,10 +37,6 @@ export default function ForgotPassword() {
           {!sent ? (
             <>
               <h1 style={{ fontSize: '1.6rem', fontWeight: 900 }}>Forgot Password?</h1>
-              <p style={{ color: 'var(--text-secondary)', fontSize: '0.92rem', marginTop: 6, marginBottom: 22 }}>
-                Enter the email address associated with your EduAdapt AI account and we’ll send a simulated reset link.
-              </p>
-
               <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 <div className="form-group">
                   <label htmlFor="reset-email" className="form-label">

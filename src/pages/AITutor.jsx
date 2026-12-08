@@ -91,7 +91,6 @@ export default function AITutor() {
       <PageHeader
         section="Main Navigation"
         title="AI Tutor"
-        subtitle="Step-by-step explanations, concept breakdowns, and guided exam preparation."
         actions={
           <button type="button" className="btn btn-primary btn-sm" onClick={startNewChat}>
             <Plus size={15} /> New Conversation

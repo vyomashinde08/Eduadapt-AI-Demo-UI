@@ -41,12 +41,6 @@ export default function Login() {
 
         <div style={{ position: 'relative', zIndex: 2 }}>
           <img src={images.logo} alt="EduAdapt AI" style={{ height: 64, objectFit: 'contain' }} />
-          <h2 style={{ fontSize: '2.1rem', fontWeight: 900, marginTop: 22, maxWidth: 420 }}>
-            Personalised Learning for a Brighter You.
-          </h2>
-          <p style={{ marginTop: 10, color: 'var(--text-secondary)', maxWidth: 410 }}>
-            Adaptive notes, interactive IT labs, AI tutoring, and smart revision tools built for calm, focused study sessions.
-          </p>
         </div>
 
         <div
@@ -93,18 +87,6 @@ export default function Login() {
           <h1 style={{ fontSize: '1.65rem', fontWeight: 900, textAlign: 'center' }}>
             Welcome Back
           </h1>
-          <p
-            style={{
-              textAlign: 'center',
-              color: 'var(--text-secondary)',
-              fontSize: '0.92rem',
-              marginTop: 6,
-              marginBottom: 22,
-            }}
-          >
-            Sign in to continue your personalized IT learning journey
-          </p>
-
           {error && (
             <div
               role="alert"

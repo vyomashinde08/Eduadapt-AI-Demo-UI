@@ -36,10 +36,6 @@ export default function WelcomeBanner() {
           <span className="welcome-banner-highlight">{firstName}!</span>
         </h1>
 
-        <p className="welcome-banner-subtitle">
-          Your personalized learning journey continues — AI-powered notes, video lessons, quizzes, and IT labs tailored to your pace.
-        </p>
-
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 4 }}>
           <Link to="/courses" className="btn btn-primary">
             Continue Learning <ArrowRight size={16} />

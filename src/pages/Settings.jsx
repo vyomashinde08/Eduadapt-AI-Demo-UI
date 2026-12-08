@@ -31,7 +31,6 @@ export default function Settings() {
       <PageHeader
         section="Progress & Settings"
         title="Settings"
-        subtitle="Manage your profile, welcome mascot illustration, appearance, notifications, privacy, and accessibility."
       />
 
       {savedNotice && (
@@ -89,9 +88,6 @@ export default function Settings() {
           <h2 style={{ fontSize: '1.1rem', fontWeight: 800, marginBottom: 6 }}>
             Welcome Banner Illustration
           </h2>
-          <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginBottom: 14 }}>
-            Choose which student or AI companion illustration appears next to your dashboard greeting.
-          </p>
           <GenderSelectionCards
             value={preferences.genderIllustration}
             onChange={setGenderIllustration}

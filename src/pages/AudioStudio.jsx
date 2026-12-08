@@ -43,7 +43,6 @@ export default function AudioStudio() {
       <PageHeader
         section="Study Tools"
         title="AI Audio Studio"
-        subtitle="Turn complex IT notes into podcast-style audio revision lessons for on-the-go learning."
       />
 
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.15fr) minmax(280px, 0.85fr)', gap: 20 }}>

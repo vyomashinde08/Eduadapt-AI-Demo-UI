@@ -31,7 +31,6 @@ export default function Flashcards() {
       <PageHeader
         section="Study Tools"
         title="Flashcards"
-        subtitle="Active recall decks with instant front/back flip cards and mastery tracking."
       />
 
       {/* Interactive Flip Card Workspace */}
@@ -84,9 +83,6 @@ export default function Flashcards() {
           <p style={{ fontSize: '1.12rem', fontWeight: 800, maxWidth: 620 }}>
             {flipped ? currentCard.back : currentCard.front}
           </p>
-          <span style={{ fontSize: '0.78rem', opacity: 0.72, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-            <RotateCw size={13} /> Click card to flip
-          </span>
         </button>
 
         <div style={{ display: 'flex', justifyContent: 'center', gap: 12, marginTop: 16 }}>

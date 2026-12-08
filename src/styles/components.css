@@ -318,11 +318,6 @@
   color: var(--text-primary);
 }
 
-.page-subtitle {
-  font-size: 0.94rem;
-  color: var(--text-secondary);
-}
-
 .breadcrumbs {
   display: flex;
   align-items: center;

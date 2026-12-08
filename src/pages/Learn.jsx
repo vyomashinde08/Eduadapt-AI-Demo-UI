@@ -28,7 +28,6 @@ export default function Learn() {
       <PageHeader
         section="Main Navigation"
         title="Learn"
-        subtitle="Discover structured IT subjects, curated topic paths, and multi-modal study resources."
       />
 
       {/* Curated Learning Paths */}
@@ -54,9 +53,6 @@ export default function Learn() {
             <h2 style={{ fontSize: '1.15rem', fontWeight: 800 }}>
               Guided Semester Readiness Path
             </h2>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
-              Combine Video Lessons, Notes Studio, and Flashcards for all 5 core computer science subjects.
-            </p>
           </div>
         </div>
         <Link to="/career-paths" className="btn btn-primary btn-sm">

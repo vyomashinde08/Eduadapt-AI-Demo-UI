@@ -33,7 +33,6 @@ export default function PracticeLab() {
       <PageHeader
         section="Learning & Practice"
         title="Practice Lab"
-        subtitle="Solve curated programming challenges with multi-language starter templates and sample test cases."
       />
 
       <div style={{ display: 'grid', gridTemplateColumns: '280px minmax(0, 1fr)', gap: 18 }}>

@@ -57,7 +57,6 @@ export default function MyMaterials() {
       <PageHeader
         section="Main Navigation"
         title="My Materials"
-        subtitle="Organize lecture slides, PDF handouts, and study documents in one searchable library."
         actions={
           <button type="button" className="btn btn-primary btn-sm" onClick={() => setUploadOpen(true)}>
             <Upload size={15} /> Upload Material
@@ -88,9 +87,6 @@ export default function MyMaterials() {
             <h2 style={{ fontSize: '1.08rem', fontWeight: 800 }}>
               Study Document Library ({materials.length} files)
             </h2>
-            <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
-              Supports PDF, DOCX, PPTX lecture notes for instant flashcard & summary previews.
-            </p>
           </div>
         </div>
         <button type="button" className="btn btn-outline" onClick={() => setUploadOpen(true)}>

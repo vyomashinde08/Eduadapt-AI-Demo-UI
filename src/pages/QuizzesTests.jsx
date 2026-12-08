@@ -35,7 +35,6 @@ export default function QuizzesTests() {
       <PageHeader
         section="Learning & Practice"
         title="Quizzes & Tests"
-        subtitle="Test your understanding with topic quizzes, instant answer review, and score mockups."
       />
 
       {!activeQuiz ? (

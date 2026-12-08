@@ -15,9 +15,6 @@ export default function RecommendedSection() {
       >
         <div>
           <h2 style={{ fontSize: '1.08rem', fontWeight: 800 }}>Recommended for You</h2>
-          <p style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-            Based on your learning goals and recent progress
-          </p>
         </div>
         <Link
           to="/learn"

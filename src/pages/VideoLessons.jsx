@@ -22,7 +22,6 @@ export default function VideoLessons() {
       <PageHeader
         section="Study Tools"
         title="Video Lessons"
-        subtitle="Visual concept walkthroughs, animated diagrams, and topic-by-topic IT lectures."
       />
 
       {/* Video Player Mockup */}
@@ -88,9 +87,6 @@ export default function VideoLessons() {
             <h2 style={{ fontSize: '1.3rem', fontWeight: 900 }}>{selectedVideo.title}</h2>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
               Instructor: <strong>{selectedVideo.instructor}</strong> • {selectedVideo.views}
-            </p>
-            <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
-              Includes visual slides, step-by-step worked examples, and downloadable short notes for rapid exam prep.
             </p>
           </div>
         </div>

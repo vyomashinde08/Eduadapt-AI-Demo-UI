@@ -45,7 +45,6 @@ export default function MindMaps() {
       <PageHeader
         section="Learning & Practice"
         title="Mind Maps"
-        subtitle="Visualize interconnected IT concepts with clean connected-node diagrams."
         actions={
           <button type="button" className="btn btn-primary btn-sm" onClick={() => setCreateOpen(true)}>
             <Plus size={15} /> Create Mind Map

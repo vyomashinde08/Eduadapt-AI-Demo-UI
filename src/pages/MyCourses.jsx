@@ -21,7 +21,6 @@ export default function MyCourses() {
       <PageHeader
         section="Main Navigation"
         title="My Courses"
-        subtitle="Track enrolled IT subjects, resume lessons, and manage your academic milestones."
         actions={
           <Link to="/learn" className="btn btn-primary btn-sm">
             Explore New Topics
@@ -145,10 +144,6 @@ export default function MyCourses() {
                   </div>
                 </div>
               </div>
-
-              <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', flex: 1 }}>
-                {course.summary}
-              </p>
 
               <div
                 style={{

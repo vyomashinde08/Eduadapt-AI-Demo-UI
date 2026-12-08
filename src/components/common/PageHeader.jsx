@@ -1,7 +1,7 @@
 import { ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-export default function PageHeader({ title, subtitle, section, actions }) {
+export default function PageHeader({ title, section, actions }) {
   return (
     <div className="page-header">
       <div className="page-title-wrap">
@@ -15,7 +15,6 @@ export default function PageHeader({ title, subtitle, section, actions }) {
           </nav>
         )}
         <h1 className="page-title">{title}</h1>
-        {subtitle && <p className="page-subtitle">{subtitle}</p>}
       </div>
       {actions && <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>{actions}</div>}
     </div>

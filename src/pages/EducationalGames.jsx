@@ -19,7 +19,6 @@ export default function EducationalGames() {
       <PageHeader
         section="Study Tools"
         title="Educational Games"
-        subtitle="Sharpen computer science intuition with bite-sized challenges and achievement badges."
       />
 
       {/* Achievement Badges Banner */}
@@ -102,10 +101,6 @@ export default function EducationalGames() {
               </div>
             </div>
 
-            <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', flex: 1 }}>
-              {game.description}
-            </p>
-
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 }}>
               <span className="badge badge-mint">+{game.xp} XP</span>
               <button
@@ -136,9 +131,6 @@ export default function EducationalGames() {
               className="illustration-contain"
               style={{ width: 76, height: 76, margin: '0 auto' }}
             />
-            <p style={{ fontSize: '0.92rem', color: 'var(--text-secondary)' }}>
-              {activeGame.description}
-            </p>
             <div className="edu-card" style={{ background: 'var(--bg-surface-alt)' }}>
               <strong style={{ display: 'block', marginBottom: 6 }}>Interactive Round Preview</strong>
               <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>

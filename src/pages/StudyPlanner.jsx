@@ -52,7 +52,6 @@ export default function StudyPlanner() {
       <PageHeader
         section="Study Tools"
         title="Study Planner"
-        subtitle="Organize your weekly timetable, allocate focus hours, and check off daily study blocks."
       />
 
       {/* Visual Summary Strip */}

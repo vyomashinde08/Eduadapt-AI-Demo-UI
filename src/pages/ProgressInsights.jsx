@@ -21,7 +21,6 @@ export default function ProgressInsights() {
       <PageHeader
         section="Progress & Settings"
         title="Progress & Insights"
-        subtitle="Track weekly study hours, subject mastery, quiz accuracy, and focus recommendations."
       />
 
       {/* Top KPI Cards */}
